@@ -1,0 +1,5062 @@
+[
+  {
+    "id": "50-of-pipeline-lost-pre-tech-validation",
+    "title": "50% of Pipeline Lost Pre-Tech Validation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Half of new opps drop before tech evaluation.",
+    "symptoms": [
+      "50% churn after discovery",
+      "No tech entries",
+      "Blame fit"
+    ],
+    "rootCauses": [
+      "Incomplete discovery",
+      "No pre-tech scoping"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Include SME in discovery",
+      "Pre-tech checklist",
+      "Role-play scoping"
+    ],
+    "enablementActions": [
+      "Scoping template"
+    ],
+    "followUpMetrics": [
+      "% opps entering tech stage"
+    ],
+    "leadershipNarrative": "Make the condition visible: Half of new opps drop before tech evaluation Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "account-plans-are-created-then-forgotten",
+    "title": "Account Plans Are Created, Then Forgotten",
+    "stage": "Plan",
+    "category": "Account",
+    "summary": "Account plans are completed as documents instead of used as decision systems.",
+    "symptoms": [
+      "Plans are stale",
+      "activity is not tied to hypotheses",
+      "reviews rebuild the story"
+    ],
+    "rootCauses": [
+      "The plan is too long",
+      "no cadence or owner keeps it alive"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Cut the plan to priorities, people, proof, and next bets",
+      "update it in reviews",
+      "archive dead assumptions"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Plan freshness",
+      "hypothesis tests",
+      "stakeholder coverage"
+    ],
+    "leadershipNarrative": "Account plans are completed as documents instead of used as decision systems The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "account planning",
+      "cadence",
+      "strategy"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "ai-agent-handoffs-have-no-clear-owner",
+    "title": "AI Agent Handoffs Have No Clear Owner",
+    "stage": "Govern",
+    "category": "AI-GTM",
+    "summary": "An automated agent completes part of the motion, but no person owns exceptions or the final customer promise.",
+    "symptoms": [
+      "Tasks disappear between systems",
+      "customers receive conflicting updates",
+      "teams blame the workflow"
+    ],
+    "rootCauses": [
+      "Human accountability and escalation were not designed with the automation"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Name the human owner at each handoff",
+      "define exception thresholds",
+      "log and review failed transfers"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Unhandled exceptions",
+      "handoff time",
+      "owner coverage"
+    ],
+    "leadershipNarrative": "An automated agent completes part of the motion, but no person owns exceptions or the final customer promise The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Sustainable Teams",
+      "agents",
+      "handoff"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-copilot-usage-drops-after-launch",
+    "title": "AI Copilot Usage Drops After Launch",
+    "stage": "Build",
+    "category": "AI-GTM",
+    "summary": "Initial curiosity does not become a durable seller workflow.",
+    "symptoms": [
+      "Logins fall",
+      "managers stop mentioning the tool",
+      "outputs remain outside live systems"
+    ],
+    "rootCauses": [
+      "The launch solved no recurring job",
+      "coaching and measurement stop after training"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pick one high-friction job",
+      "embed it in the existing workflow",
+      "coach managers to inspect the result"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Weekly completed jobs",
+      "repeat users",
+      "manager inspection rate"
+    ],
+    "leadershipNarrative": "Initial curiosity does not become a durable seller workflow The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "GTM Execution",
+      "Sustainable Teams",
+      "adoption",
+      "copilot"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-demo-is-not-tied-to-a-business-process",
+    "title": "AI Demo Is Not Tied to a Business Process",
+    "stage": "Advance",
+    "category": "AI-GTM",
+    "summary": "The demo is impressive but leaves the buyer unsure where work changes or who owns the result.",
+    "symptoms": [
+      "Audience asks what happens next",
+      "features branch endlessly",
+      "risks stay abstract"
+    ],
+    "rootCauses": [
+      "The story begins with model capability instead of a priority workflow"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Show the current workflow, assisted decision, human control, and measurable exit condition"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Workflow owner identified",
+      "next-step conversion",
+      "exit criteria agreed"
+    ],
+    "leadershipNarrative": "The demo is impressive but leaves the buyer unsure where work changes or who owns the result The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "demo",
+      "workflow"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-forecast-conflicts-with-manager-judgment",
+    "title": "AI Forecast Conflicts with Manager Judgment",
+    "stage": "Forecast",
+    "category": "AI-GTM",
+    "summary": "A model and the manager produce different calls without a disciplined way to learn from the gap.",
+    "symptoms": [
+      "Leaders choose whichever number they prefer",
+      "reps game fields",
+      "trust in both views falls"
+    ],
+    "rootCauses": [
+      "Inputs and assumptions are opaque",
+      "disagreements are not recorded or scored later"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Record the difference and reason",
+      "preserve the manager call",
+      "score both after the outcome",
+      "improve inputs"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Disagreement rate",
+      "reason coverage",
+      "calibration by source"
+    ],
+    "leadershipNarrative": "A model and the manager produce different calls without a disciplined way to learn from the gap The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "forecast",
+      "judgment"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-meeting-notes-record-the-wrong-next-step",
+    "title": "AI Meeting Notes Record the Wrong Next Step",
+    "stage": "Execute",
+    "category": "AI-GTM",
+    "summary": "Generated notes look polished but misstate decisions, owners, or customer commitments.",
+    "symptoms": [
+      "Follow-ups conflict with the call",
+      "owners dispute tasks",
+      "CRM updates copy the error"
+    ],
+    "rootCauses": [
+      "No one verifies decision fields",
+      "confidence in fluent output is too high"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Require owner and decision verification before CRM sync",
+      "compare a sample with recordings",
+      "fix the template"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Verified-note rate",
+      "corrected commitments",
+      "CRM error rate"
+    ],
+    "leadershipNarrative": "Generated notes look polished but misstate decisions, owners, or customer commitments The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "accuracy",
+      "meetings"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-qualification-conflicts-with-the-sales-method",
+    "title": "AI Qualification Conflicts with the Sales Method",
+    "stage": "Diagnose",
+    "category": "AI-GTM",
+    "summary": "The assistant labels deal quality using signals that do not match how leaders qualify opportunities.",
+    "symptoms": [
+      "AI and manager calls disagree",
+      "reps shop for the preferred answer",
+      "forecast debates grow"
+    ],
+    "rootCauses": [
+      "The model taxonomy and sales method were never mapped"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map fields and thresholds to the qualification method",
+      "document exceptions",
+      "test on closed deals"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Agreement rate",
+      "exception reasons",
+      "forecast variance"
+    ],
+    "leadershipNarrative": "The assistant labels deal quality using signals that do not match how leaders qualify opportunities The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "method",
+      "qualification"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-roi-claim-cannot-be-defended",
+    "title": "AI ROI Claim Cannot Be Defended",
+    "stage": "Advance",
+    "category": "AI-GTM",
+    "summary": "The business case uses productivity or revenue claims without a credible baseline or causal path.",
+    "symptoms": [
+      "Finance challenges assumptions",
+      "benefits mix avoided cost and growth",
+      "proof changes by slide"
+    ],
+    "rootCauses": [
+      "The team borrowed category claims",
+      "measurement was not designed before the pilot"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Set the current baseline",
+      "separate value types",
+      "define what the pilot can actually prove"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Baseline approval",
+      "measured pilot outcomes",
+      "assumption ownership"
+    ],
+    "leadershipNarrative": "The business case uses productivity or revenue claims without a credible baseline or causal path The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Predictable Revenue",
+      "ROI",
+      "Stakeholder Alignment",
+      "business case"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-sdr-over-contacts-the-market",
+    "title": "AI SDR Over-Contacts the Market",
+    "stage": "Execute",
+    "category": "AI-GTM",
+    "summary": "Automated prospecting exceeds the frequency and relevance the brand can defend.",
+    "symptoms": [
+      "Accounts receive duplicate messages",
+      "domain reputation weakens",
+      "strategic buyers complain"
+    ],
+    "rootCauses": [
+      "Systems are not coordinated",
+      "suppression and frequency limits are missing"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Create account-level contact limits",
+      "coordinate channels",
+      "stop sequences when human engagement begins"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Duplicate-contact rate",
+      "complaints",
+      "engaged-account suppression"
+    ],
+    "leadershipNarrative": "Automated prospecting exceeds the frequency and relevance the brand can defend The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "SDR",
+      "Stakeholder Alignment",
+      "brand"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-tool-sprawl-has-no-business-owner",
+    "title": "AI Tool Sprawl Has No Business Owner",
+    "stage": "Plan",
+    "category": "AI-GTM",
+    "summary": "Teams buy overlapping AI tools without shared standards, adoption plans, or value measures.",
+    "symptoms": [
+      "Duplicate licenses grow",
+      "data paths differ",
+      "reps switch between tools"
+    ],
+    "rootCauses": [
+      "Purchases follow demos",
+      "ownership stops at procurement",
+      "the job to be done is unclear"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Inventory tools by workflow and owner",
+      "keep the vital few",
+      "set renewal evidence before expanding"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Active licenses",
+      "overlapping workflows",
+      "renewal evidence coverage"
+    ],
+    "leadershipNarrative": "Teams buy overlapping AI tools without shared standards, adoption plans, or value measures The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Sustainable Teams",
+      "spend",
+      "tools"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-tools-not-adopted-by-sales-reps",
+    "title": "AI Tools Not Adopted by Sales Reps",
+    "stage": "Build",
+    "category": "AI-GTM",
+    "summary": "AI tools were launched, but sellers do not trust them enough to change their work.",
+    "symptoms": [
+      "Usage drops after training",
+      "outputs are copied then rewritten",
+      "managers avoid the tool"
+    ],
+    "rootCauses": [
+      "The workflow was not chosen with reps",
+      "quality varies",
+      "success is measured as logins"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Choose one repeatable job",
+      "compare assisted and unassisted work",
+      "let reps shape the guardrails"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Weekly active workflow use",
+      "accepted output rate",
+      "time saved per completed job"
+    ],
+    "leadershipNarrative": "AI tools were launched, but sellers do not trust them enough to change their work The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "GTM Execution",
+      "Sustainable Teams",
+      "adoption",
+      "workflow"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "ai-generated-outreach-erodes-trust",
+    "title": "AI-Generated Outreach Erodes Trust",
+    "stage": "Execute",
+    "category": "AI-GTM",
+    "summary": "Automated messages are reaching buyers faster than the team can protect relevance and tone.",
+    "symptoms": [
+      "Prospects cite generic messages",
+      "unsubscribe and complaint rates rise",
+      "reps cannot explain why a message was sent"
+    ],
+    "rootCauses": [
+      "Automation is optimized for volume",
+      "account context is thin",
+      "no human owns the final standard"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pause the weak sequence",
+      "sample messages with reps",
+      "define context, review, and stop rules"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Positive reply rate",
+      "complaint rate",
+      "human review coverage"
+    ],
+    "leadershipNarrative": "Automated messages are reaching buyers faster than the team can protect relevance and tone The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "outreach",
+      "trust"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "ai-generated-proposals-lose-the-point-of-view",
+    "title": "AI-Generated Proposals Lose the Point of View",
+    "stage": "Advance",
+    "category": "AI-GTM",
+    "summary": "Proposals are longer and faster but sound interchangeable and avoid the hard decision.",
+    "symptoms": [
+      "Executive summary repeats discovery",
+      "alternatives are vague",
+      "differentiation disappears"
+    ],
+    "rootCauses": [
+      "The prompt requests completeness, not judgment",
+      "account strategy is absent"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Write the decision and point of view first",
+      "use AI for structure and checks",
+      "require an owner to sharpen the tradeoff"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Decision clarity review",
+      "proposal-to-next-step conversion"
+    ],
+    "leadershipNarrative": "Proposals are longer and faster but sound interchangeable and avoid the hard decision The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "differentiation",
+      "proposal"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "automation-creates-activity-not-pipeline",
+    "title": "Automation Creates Activity, Not Pipeline",
+    "stage": "Diagnose",
+    "category": "AI-GTM",
+    "summary": "AI expands touches and tasks without improving qualified customer movement.",
+    "symptoms": [
+      "Activity rises",
+      "reply quality falls",
+      "stage creation does not change"
+    ],
+    "rootCauses": [
+      "The system optimizes the easiest count",
+      "qualification and customer value are outside the goal"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Change the objective from volume to qualified movement",
+      "cap low-signal activity",
+      "inspect buyer response"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Qualified opportunities per sequence",
+      "positive reply quality",
+      "wasted touches"
+    ],
+    "leadershipNarrative": "AI expands touches and tasks without improving qualified customer movement The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "automation",
+      "pipeline"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "backlog-of-admin-tasks-over-coaching",
+    "title": "Backlog of Admin Tasks Over Coaching",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Reps drown in admin, reducing selling time.",
+    "symptoms": [
+      "CRM surge Fridays",
+      "Low selling hours",
+      "Rep complaints"
+    ],
+    "rootCauses": [
+      "No time allocation",
+      "Process inefficiencies"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Audit time allocation",
+      "Block admin slots",
+      "Automate templates"
+    ],
+    "enablementActions": [
+      "Email/meeting templates"
+    ],
+    "followUpMetrics": [
+      "Selling vs. admin time"
+    ],
+    "leadershipNarrative": "Make the condition visible: Reps drown in admin, reducing selling time Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "buyer-asks-about-ai-governance-and-the-rep-cannot-answer",
+    "title": "Buyer Asks About AI Governance and the Rep Cannot Answer",
+    "stage": "Advance",
+    "category": "AI-GTM",
+    "summary": "A legitimate governance question stalls the deal because the seller lacks a clear, bounded response.",
+    "symptoms": [
+      "Answers vary by rep",
+      "security joins late",
+      "commitments exceed policy"
+    ],
+    "rootCauses": [
+      "Product, legal, and sales guidance is scattered or too technical"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Create an approved governance brief",
+      "teach reps what they can answer",
+      "define the expert handoff"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "First-response accuracy",
+      "expert handoff time",
+      "repeated governance questions"
+    ],
+    "leadershipNarrative": "A legitimate governance question stalls the deal because the seller lacks a clear, bounded response The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "buyer trust",
+      "governance"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "close-dates-not-credible",
+    "title": "Close Dates Not Credible",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Forecasted close dates consistently slip due to no validation.",
+    "symptoms": [
+      "≥50% committed opps miss dates",
+      "Forecast <60% accuracy",
+      "Rep optimism"
+    ],
+    "rootCauses": [
+      "No customer milestone validation",
+      "No commercial gating"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Use close-date validation checklist",
+      "Confirm procurement timelines",
+      "Re-baseline dates if needed"
+    ],
+    "enablementActions": [
+      "Add date-validation field"
+    ],
+    "followUpMetrics": [
+      "% validated close dates"
+    ],
+    "leadershipNarrative": "Make the condition visible: Forecasted close dates consistently slip due to no validation Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "constantly-hiring-new-team-members",
+    "title": "Constantly Hiring New Team Members",
+    "stage": "Build",
+    "category": "Organization",
+    "summary": "Hiring is masking an operating problem instead of adding healthy capacity.",
+    "symptoms": [
+      "Roles turn over quickly",
+      "managers are always onboarding",
+      "productivity ramps vary widely"
+    ],
+    "rootCauses": [
+      "Role expectations are unclear",
+      "selection and onboarding are disconnected",
+      "weak management goes unaddressed"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Separate capacity need from attrition cause",
+      "audit the role scorecard",
+      "inspect the first 30 days"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Regrettable attrition",
+      "time to first qualified opportunity"
+    ],
+    "leadershipNarrative": "Hiring is masking an operating problem instead of adding healthy capacity The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Sustainable Teams",
+      "capacity",
+      "hiring",
+      "onboarding"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "crm-underutilization-by-sales-team",
+    "title": "CRM Underutilization by Sales Team",
+    "stage": "Execute",
+    "category": "System",
+    "summary": "The CRM does not reflect the decisions managers and sellers are actually making.",
+    "symptoms": [
+      "Fields are stale",
+      "side spreadsheets dominate",
+      "review time is spent repairing data"
+    ],
+    "rootCauses": [
+      "Required fields do not serve the motion",
+      "leaders tolerate workarounds",
+      "automation adds friction"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Reduce fields to decision value",
+      "run reviews from CRM",
+      "fix one friction point each week"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Field freshness",
+      "reviews run from CRM",
+      "duplicate trackers"
+    ],
+    "leadershipNarrative": "The CRM does not reflect the decisions managers and sellers are actually making The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CRM",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "hygiene",
+      "system"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "customer-data-entered-into-unapproved-ai-tools",
+    "title": "Customer Data Entered into Unapproved AI Tools",
+    "stage": "Govern",
+    "category": "AI-GTM",
+    "summary": "Reps are using public AI tools with customer or deal information outside approved controls.",
+    "symptoms": [
+      "Sensitive details appear in prompts",
+      "tool use is hidden",
+      "security questions surprise managers"
+    ],
+    "rootCauses": [
+      "The approved path is unclear or slow",
+      "training focused on features instead of data boundaries"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Stop unsafe use",
+      "involve security and legal",
+      "publish examples of allowed, restricted, and prohibited data"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Approved-tool usage",
+      "policy acknowledgements",
+      "incidents"
+    ],
+    "leadershipNarrative": "Reps are using public AI tools with customer or deal information outside approved controls The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Sustainable Teams",
+      "governance",
+      "security"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "customer-journeys-are-fragmented-or-unmapped",
+    "title": "Customer Journeys Are Fragmented or Unmapped",
+    "stage": "Discover",
+    "category": "Customer",
+    "summary": "No one can see the full path from first interest through value realization.",
+    "symptoms": [
+      "Handoffs lose context",
+      "messages repeat",
+      "expansion signals are missed"
+    ],
+    "rootCauses": [
+      "Functions optimize local steps",
+      "journey ownership is absent",
+      "feedback is not shared"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map one priority journey with customers",
+      "mark friction and evidence",
+      "assign owners to the seams"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Handoff defects",
+      "time between stages",
+      "journey owner coverage"
+    ],
+    "leadershipNarrative": "No one can see the full path from first interest through value realization The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "customer",
+      "handoffs",
+      "journey"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "customer-sees-vendor-as-commodity",
+    "title": "Customer Sees Vendor as Commodity",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "The customer cannot see a meaningful difference beyond price and feature coverage.",
+    "symptoms": [
+      "Procurement takes control",
+      "demos look interchangeable",
+      "discount pressure rises"
+    ],
+    "rootCauses": [
+      "Discovery stayed generic",
+      "the point of view lacks a hard choice or proof"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Name the costly status quo",
+      "show a distinct path and tradeoff",
+      "bring customer-relevant proof"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Business problem confirmed",
+      "non-price decision criteria"
+    ],
+    "leadershipNarrative": "The customer cannot see a meaningful difference beyond price and feature coverage The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "differentiation",
+      "proof",
+      "value"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "customer-service-feedback-doesnt-influence-sales",
+    "title": "Customer Service Feedback Doesn’t Influence Sales",
+    "stage": "Build",
+    "category": "Organization",
+    "summary": "Sales keeps repeating promises and patterns that service teams know create friction.",
+    "symptoms": [
+      "Objections recur",
+      "handoffs disappoint",
+      "renewal risk surprises sellers"
+    ],
+    "rootCauses": [
+      "Feedback lives in another system",
+      "no cross-functional cadence turns it into action"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Bring service evidence into account reviews",
+      "tag recurring themes",
+      "change one play from the signal"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Themes closed",
+      "playbook changes",
+      "repeat complaint rate"
+    ],
+    "leadershipNarrative": "Sales keeps repeating promises and patterns that service teams know create friction The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "feedback",
+      "learning",
+      "service"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "deal-slips-post-technical-validation",
+    "title": "Deal Slips Post-Technical Validation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Deals approved technically but stall in procurement.",
+    "symptoms": [
+      "High slip rate post-tech",
+      "Procurement delays",
+      "No gating"
+    ],
+    "rootCauses": [
+      "No procurement readiness",
+      "Focus only on tech champions"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Add procurement gating in checklist",
+      "Train rep on procurement process",
+      "Weekly legal/procurement review"
+    ],
+    "enablementActions": [
+      "Procurement milestone checklist"
+    ],
+    "followUpMetrics": [
+      "Post-tech conversion %"
+    ],
+    "leadershipNarrative": "Make the condition visible: Deals approved technically but stall in procurement Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "deals-die-in-legal-or-procurement",
+    "title": "Deals Die in Legal or Procurement",
+    "stage": "Close",
+    "category": "Opportunity",
+    "summary": "Commercial and legal work begins after urgency and sponsorship have already weakened.",
+    "symptoms": [
+      "Redlines start late",
+      "security surprises appear",
+      "discounts replace tradeoffs"
+    ],
+    "rootCauses": [
+      "Close planning omitted procurement, legal, security, and fallback positions"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map the paper process early",
+      "agree give-gets and escalation paths",
+      "keep the business sponsor active"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Paper-process start date",
+      "unresolved redlines",
+      "sponsor engagement"
+    ],
+    "leadershipNarrative": "Commercial and legal work begins after urgency and sponsorship have already weakened The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "close",
+      "legal",
+      "procurement"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "discounting-too-heavily",
+    "title": "Discounting Too Heavily",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep offers discounts prematurely, eroding margin.",
+    "symptoms": [
+      ">10% discounts routinely",
+      "Deals only at deep discount"
+    ],
+    "rootCauses": [
+      "No value-based negotiation",
+      "Quota pressure"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale",
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Teach value negotiation",
+      "Role-play objections",
+      "Discount approval >5%"
+    ],
+    "enablementActions": [
+      "Discount workflow"
+    ],
+    "followUpMetrics": [
+      "Avg discount %"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep offers discounts prematurely, eroding margin Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-chief-data-officer-cdo",
+    "title": "Engaging the Chief Data Officer (CDO)",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The CDO sees another use case that may increase data risk or fragmentation.",
+    "symptoms": [
+      "Questions center on lineage, access, and ownership",
+      "business sponsorship is weak"
+    ],
+    "rootCauses": [
+      "The seller separates business value from data governance"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pair the business decision with its data contract",
+      "name owners and controls",
+      "define a governed first use"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Data owner engaged",
+      "controls agreed",
+      "first use approved"
+    ],
+    "leadershipNarrative": "The CDO sees another use case that may increase data risk or fragmentation The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CDO",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "data",
+      "governance"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-chief-financial-officer-cfo",
+    "title": "Engaging the Chief Financial Officer (CFO)",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The CFO sees cost but not a controlled path to measurable value.",
+    "symptoms": [
+      "Benefits are broad",
+      "assumptions are hidden",
+      "risk sits outside the model"
+    ],
+    "rootCauses": [
+      "The business case relies on activity or aspiration instead of decision-grade economics"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Expose assumptions",
+      "tie value to a baseline",
+      "stage investment against proof and risk"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Baseline approved",
+      "assumptions owned",
+      "investment gates agreed"
+    ],
+    "leadershipNarrative": "The CFO sees cost but not a controlled path to measurable value The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CFO",
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "business case",
+      "finance"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-chief-marketing-officer-cmo",
+    "title": "Engaging the Chief Marketing Officer (CMO)",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The CMO cannot see how the proposal changes demand quality, brand trust, or growth efficiency.",
+    "symptoms": [
+      "Conversation centers on output volume",
+      "sales and marketing measures conflict"
+    ],
+    "rootCauses": [
+      "The point of view ignores audience and attribution realities"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Connect the motion to a customer segment and buying moment",
+      "align on one quality measure",
+      "show proof"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "CMO priority confirmed",
+      "shared quality measure"
+    ],
+    "leadershipNarrative": "The CMO cannot see how the proposal changes demand quality, brand trust, or growth efficiency The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CMO",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "executive",
+      "marketing"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-chief-revenue-officer-cro",
+    "title": "Engaging the Chief Revenue Officer (CRO)",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The CRO conversation is not yet tied to a revenue-system decision.",
+    "symptoms": [
+      "Discussion stays at feature level",
+      "impact is framed as activity",
+      "no operating tradeoff is named"
+    ],
+    "rootCauses": [
+      "The rep has not linked the problem to coverage, conversion, capacity, or predictability"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Frame the decision in revenue mechanics",
+      "show the cost of the current constraint",
+      "ask for the operating priority"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "CRO priority confirmed",
+      "decision metric agreed"
+    ],
+    "leadershipNarrative": "The CRO conversation is not yet tied to a revenue-system decision The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CRO",
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "executive",
+      "revenue"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-chief-technology-officer-cto",
+    "title": "Engaging the Chief Technology Officer (CTO)",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The CTO cannot see why this change deserves architecture and delivery capacity now.",
+    "symptoms": [
+      "Technical fit is discussed without priority",
+      "integration effort is vague"
+    ],
+    "rootCauses": [
+      "The rep has not connected architecture choices to business urgency and operating risk"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Show the decision, constraint, and technical path together",
+      "make tradeoffs explicit",
+      "bring delivery evidence"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Technical sponsor named",
+      "path and tradeoffs agreed"
+    ],
+    "leadershipNarrative": "The CTO cannot see why this change deserves architecture and delivery capacity now The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "CTO",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "executive",
+      "technology"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-vp-of-commerce",
+    "title": "Engaging the VP of Commerce",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The commerce leader cannot connect the proposal to conversion, margin, and experience together.",
+    "symptoms": [
+      "Pitch isolates a channel",
+      "operating constraints stay hidden",
+      "metrics compete"
+    ],
+    "rootCauses": [
+      "Discovery did not map the full buying journey or commercial tradeoffs"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map the priority journey",
+      "quantify the breakpoint",
+      "show how the operating model changes"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Journey owner engaged",
+      "breakpoint metric agreed"
+    ],
+    "leadershipNarrative": "The commerce leader cannot connect the proposal to conversion, margin, and experience together The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "commerce",
+      "executive",
+      "journey"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "engaging-the-vp-of-supply-chain",
+    "title": "Engaging the VP of Supply Chain",
+    "stage": "Advance",
+    "category": "Executive",
+    "summary": "The supply-chain leader sees technology talk without a credible resilience or flow outcome.",
+    "symptoms": [
+      "Discussion stalls on integration",
+      "risk and exception handling dominate"
+    ],
+    "rootCauses": [
+      "The proposal does not start from a decision, constraint, or service level"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Lead with one flow constraint",
+      "map exception ownership",
+      "define the service and risk measure"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Constraint confirmed",
+      "service-level measure agreed"
+    ],
+    "leadershipNarrative": "The supply-chain leader sees technology talk without a credible resilience or flow outcome The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "executive",
+      "operations",
+      "supply chain"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "executive-meetings-dont-advance-the-deal",
+    "title": "Executive Meetings Don’t Advance the Deal",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "Executive time is secured, but the meeting creates no decision or change in access.",
+    "symptoms": [
+      "Conversation is pleasant",
+      "next steps are vague",
+      "attendees delegate follow-up"
+    ],
+    "rootCauses": [
+      "The meeting lacks a sharp point of view, decision, and give-get"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Write the decision objective",
+      "lead with a business tension",
+      "close on owner, evidence, and date"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Meetings with decision outcome",
+      "executive next steps"
+    ],
+    "leadershipNarrative": "Executive time is secured, but the meeting creates no decision or change in access The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "access",
+      "decision",
+      "executive meeting"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "growing-bureaucracy-in-sales-org",
+    "title": "Growing Bureaucracy in Sales Org",
+    "stage": "Build",
+    "category": "Organization",
+    "summary": "Controls meant to reduce risk are slowing customer work and weakening ownership.",
+    "symptoms": [
+      "Approvals multiply",
+      "sellers maintain duplicate fields",
+      "leaders join routine decisions"
+    ],
+    "rootCauses": [
+      "Exceptions became process",
+      "systems do not share data",
+      "trust is replaced with checkpoints"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Trace one deal through the system",
+      "remove checks with no decision value",
+      "publish clear exception rules"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Cycle time",
+      "approval steps per deal",
+      "duplicate data entry"
+    ],
+    "leadershipNarrative": "Controls meant to reduce risk are slowing customer work and weakening ownership The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "bureaucracy",
+      "process",
+      "velocity"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "hallucinated-account-research-reaches-the-buyer",
+    "title": "Hallucinated Account Research Reaches the Buyer",
+    "stage": "Discover",
+    "category": "AI-GTM",
+    "summary": "AI-generated research includes claims the team cannot source or defend.",
+    "symptoms": [
+      "Reps repeat false initiatives",
+      "buyers correct basic facts",
+      "citations do not resolve"
+    ],
+    "rootCauses": [
+      "Speed is rewarded",
+      "sources are not required",
+      "generated text is mistaken for research"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Trace every material claim to a source",
+      "label hypotheses",
+      "remove anything the rep cannot defend"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Sourced-claim rate",
+      "buyer corrections",
+      "research review rate"
+    ],
+    "leadershipNarrative": "AI-generated research includes claims the team cannot source or defend The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "credibility",
+      "research"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "inability-to-leverage-data-analytics-for-sales-motion",
+    "title": "Inability to Leverage Data & Analytics for Sales Motion",
+    "stage": "Diagnose",
+    "category": "Organization",
+    "summary": "The team has dashboards but cannot turn them into a next move.",
+    "symptoms": [
+      "Reports are reviewed without decisions",
+      "definitions differ",
+      "analysis arrives after the window"
+    ],
+    "rootCauses": [
+      "Metrics lack owners and thresholds",
+      "data is not tied to cadence"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Choose one decision per dashboard",
+      "define the threshold and owner",
+      "retire measures with no action"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Decision latency",
+      "measures with named action",
+      "dashboard usage"
+    ],
+    "leadershipNarrative": "The team has dashboards but cannot turn them into a next move The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "analytics",
+      "decisions",
+      "metrics"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "inadequate-probing-during-discovery",
+    "title": "Inadequate Probing during Discovery",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep fails to ask deep questions, missing insights.",
+    "symptoms": [
+      "Shallow discovery notes",
+      "Rush to solution",
+      "Gaps"
+    ],
+    "rootCauses": [
+      "No questioning framework",
+      "Rushing"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Teach SPIN questioning",
+      "Review notes",
+      "Mock discovery"
+    ],
+    "enablementActions": [
+      "Question library"
+    ],
+    "followUpMetrics": [
+      "% discovery fields completed"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep fails to ask deep questions, missing insights Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "inconsistent-messaging-to-customers",
+    "title": "Inconsistent Messaging to Customers",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Reps deliver mixed messages, confusing buyers.",
+    "symptoms": [
+      "Contradictory statements",
+      "Customer feedback",
+      "Lost credibility"
+    ],
+    "rootCauses": [
+      "No messaging playbook",
+      "Improvisation"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Roll out messaging guide",
+      "Role-play objections",
+      "Review call recordings"
+    ],
+    "enablementActions": [
+      "Messaging portal"
+    ],
+    "followUpMetrics": [
+      "Call quality scores"
+    ],
+    "leadershipNarrative": "Make the condition visible: Reps deliver mixed messages, confusing buyers Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "inconsistent-or-inaccessible-reporting",
+    "title": "Inconsistent or Inaccessible Reporting",
+    "stage": "Diagnose",
+    "category": "System",
+    "summary": "Leaders debate whose report is right before they can discuss the business.",
+    "symptoms": [
+      "Totals conflict",
+      "access depends on one analyst",
+      "definitions change across meetings"
+    ],
+    "rootCauses": [
+      "Metric definitions and ownership are missing",
+      "source systems are not reconciled"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Publish a metrics glossary",
+      "assign source and owner",
+      "validate the vital few before adding more"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Definition coverage",
+      "report reconciliation time",
+      "access failures"
+    ],
+    "leadershipNarrative": "Leaders debate whose report is right before they can discuss the business The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "metrics",
+      "reporting",
+      "truth"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "insufficient-demo-preparation",
+    "title": "Insufficient Demo Preparation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Demos aren’t tailored, losing customer interest.",
+    "symptoms": [
+      "Generic slides",
+      "Irrelevant demos",
+      "Overruns"
+    ],
+    "rootCauses": [
+      "No customization process",
+      "No customer prep"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pre-demo discovery",
+      "Co-build script",
+      "Rehearsals"
+    ],
+    "enablementActions": [
+      "Demo playbook"
+    ],
+    "followUpMetrics": [
+      "Demo satisfaction ratings"
+    ],
+    "leadershipNarrative": "Make the condition visible: Demos aren’t tailored, losing customer interest Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-business-value-selling",
+    "title": "Lack of Business Value Selling",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Discussions focus on features rather than outcomes.",
+    "symptoms": [
+      "Heavy on slides",
+      "Light on ROI",
+      "Low deal size"
+    ],
+    "rootCauses": [
+      "No ROI templates",
+      "Unfamiliar with KPIs"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Co-create ROI calculators",
+      "Role-play outcome narratives",
+      "Conduct KPI deep-dives"
+    ],
+    "enablementActions": [
+      "Provide value-story one-pagers"
+    ],
+    "followUpMetrics": [
+      "% deals with ROI case"
+    ],
+    "leadershipNarrative": "Make the condition visible: Discussions focus on features rather than outcomes Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-buyer-consensus-in-large-deals",
+    "title": "Lack of Buyer Consensus in Large Deals",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "Stakeholders support different outcomes and no one owns the shared decision.",
+    "symptoms": [
+      "Meetings repeat",
+      "requirements conflict",
+      "approval dates slip"
+    ],
+    "rootCauses": [
+      "Stakeholder map is incomplete",
+      "tradeoffs stay private",
+      "the economic buyer is absent"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map goals and vetoes",
+      "run a decision session",
+      "document shared criteria and unresolved tradeoffs"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Consensus map coverage",
+      "shared criteria agreed",
+      "open vetoes"
+    ],
+    "leadershipNarrative": "Stakeholders support different outcomes and no one owns the shared decision The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "consensus",
+      "enterprise",
+      "stakeholders"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-clarity-on-team",
+    "title": "Lack of Clarity on Team",
+    "stage": "Build",
+    "category": "Team",
+    "summary": "People cannot explain what matters now or who owns the next decision.",
+    "symptoms": [
+      "Work duplicates",
+      "priorities conflict",
+      "meetings end without owners"
+    ],
+    "rootCauses": [
+      "Strategy was announced but not translated",
+      "decision rights are vague",
+      "too many goals compete"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Write the quarter on one page",
+      "assign decision owners",
+      "stop work that does not support the vital few"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Priority recall",
+      "decisions with named owner",
+      "stopped work"
+    ],
+    "leadershipNarrative": "People cannot explain what matters now or who owns the next decision The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Sustainable Teams",
+      "clarity",
+      "focus",
+      "ownership"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-competitive-positioning",
+    "title": "Lack of Competitive Positioning",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep can’t articulate differentiation against competitors.",
+    "symptoms": [
+      "Customer references rival features",
+      "Lost deals"
+    ],
+    "rootCauses": [
+      "No battlecards",
+      "Unfamiliar differentiation"
+    ],
+    "focusAreas": [
+      "GTM Execution",
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Review battlecards",
+      "Mock competitive calls",
+      "Update differentiation weekly"
+    ],
+    "enablementActions": [
+      "Battlecard library"
+    ],
+    "followUpMetrics": [
+      "Win rate vs. competitors"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep can’t articulate differentiation against competitors Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-content-management-strategy",
+    "title": "Lack of Content Management Strategy",
+    "stage": "Build",
+    "category": "Enablement",
+    "summary": "Sellers cannot find, trust, or adapt the material they need.",
+    "symptoms": [
+      "Old decks circulate",
+      "reps rebuild assets",
+      "proof is hard to locate"
+    ],
+    "rootCauses": [
+      "No owner or retirement rule",
+      "content follows launches rather than buyer decisions"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Audit content by buyer decision",
+      "assign owners and expiry dates",
+      "create a short path to approved proof"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Search success",
+      "asset reuse",
+      "expired content removed"
+    ],
+    "leadershipNarrative": "Sellers cannot find, trust, or adapt the material they need The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "content",
+      "enablement",
+      "proof"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-territory-prioritization",
+    "title": "Lack of Territory Prioritization",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep treats all accounts equally, missing top opportunities.",
+    "symptoms": [
+      "Uniform outreach",
+      "Low close rates",
+      "No ranking"
+    ],
+    "rootCauses": [
+      "No segmentation process",
+      "Overload"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Segment accounts by potential",
+      "Co-plan outreach per segment",
+      "Weekly segment review"
+    ],
+    "enablementActions": [
+      "Territory maps"
+    ],
+    "followUpMetrics": [
+      "Win rate by segment"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep treats all accounts equally, missing top opportunities Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "lack-of-vision-selling",
+    "title": "Lack of Vision Selling",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep focuses on features instead of painting future vision.",
+    "symptoms": [
+      "Feature overload",
+      "Customer asks “Why now?”",
+      "No urgency"
+    ],
+    "rootCauses": [
+      "No vision-training",
+      "Comfort with demos"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Vision-selling workshop",
+      "Co-present future-state",
+      "Role-play urgency"
+    ],
+    "enablementActions": [
+      "Vision templates"
+    ],
+    "followUpMetrics": [
+      "% presentations with vision"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep focuses on features instead of painting future vision Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "late-discovery-causing-delays",
+    "title": "Late Discovery Causing Delays",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Key discovery questions asked too late, extending cycle.",
+    "symptoms": [
+      "Discovery late in deal",
+      "Rework of requirements",
+      "Customer frustration"
+    ],
+    "rootCauses": [
+      "No discovery framework",
+      "Rushing to proposal"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Introduce discovery checklist",
+      "Shadow calls",
+      "Require checklist before proposals"
+    ],
+    "enablementActions": [
+      "Publish discovery guide"
+    ],
+    "followUpMetrics": [
+      "% deals with checklist"
+    ],
+    "leadershipNarrative": "Make the condition visible: Key discovery questions asked too late, extending cycle Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "late-quarter-pipeline-creation",
+    "title": "Late Quarter Pipeline Creation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep scrambles to fill pipeline late in quarter, lowering win rates.",
+    "symptoms": [
+      "Spike in opp creation final 2 weeks",
+      "Low win %",
+      "High discounting"
+    ],
+    "rootCauses": [
+      "Neglected prospecting early",
+      "No interim targets"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Review quarterly plan at start",
+      "Set interim pipeline milestones",
+      "Mid-quarter health check"
+    ],
+    "enablementActions": [
+      "Calendar reminders for checkpoints"
+    ],
+    "followUpMetrics": [
+      "Timing of opp creation vs. plan"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep scrambles to fill pipeline late in quarter, lowering win rates Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "low-customer-reference-usage",
+    "title": "Low Customer Reference Usage",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep seldom leverages references, weakening credibility.",
+    "symptoms": [
+      "No reference calls",
+      "Unaware of library",
+      "Few testimonials"
+    ],
+    "rootCauses": [
+      "No process",
+      "Poor access"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Train on reference process",
+      "Role-play reference calls",
+      "Target 1 reference/deal"
+    ],
+    "enablementActions": [
+      "Reference library"
+    ],
+    "followUpMetrics": [
+      "# reference calls"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep seldom leverages references, weakening credibility Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "low-executive-sponsor-engagement",
+    "title": "Low Executive Sponsor Engagement",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Exec sponsors not engaged early, stalling strategic deals.",
+    "symptoms": [
+      "No C-level meetings",
+      "Deals slow",
+      "Rep discomfort"
+    ],
+    "rootCauses": [
+      "No engagement plan",
+      "Discomfort with exec outreach"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Build exec meeting playbook",
+      "Shadow/role-play outreach",
+      "Target 1 exec call per deal"
+    ],
+    "enablementActions": [
+      "Exec meeting template"
+    ],
+    "followUpMetrics": [
+      "# of exec meetings"
+    ],
+    "leadershipNarrative": "Make the condition visible: Exec sponsors not engaged early, stalling strategic deals Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "low-quality-work",
+    "title": "Low Quality Work",
+    "stage": "Execute",
+    "category": "Individual",
+    "summary": "Work reaches customers or leaders before it meets the team standard.",
+    "symptoms": [
+      "Rework is common",
+      "basic errors recur",
+      "reviewers fix the work themselves"
+    ],
+    "rootCauses": [
+      "The standard is implied",
+      "feedback arrives late",
+      "speed is rewarded without a quality check"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Define a visible quality bar",
+      "review one recent example against it",
+      "add a short pre-send check"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "First-pass approval rate",
+      "repeat error count"
+    ],
+    "leadershipNarrative": "Work reaches customers or leaders before it meets the team standard The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Sustainable Teams",
+      "craft",
+      "feedback",
+      "quality"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "low-team-morale",
+    "title": "Low Team Morale",
+    "stage": "Coach",
+    "category": "Team",
+    "summary": "Energy is falling because effort, clarity, and progress no longer connect.",
+    "symptoms": [
+      "Meetings go quiet",
+      "collaboration drops",
+      "small setbacks feel final"
+    ],
+    "rootCauses": [
+      "Priorities change without context",
+      "wins are invisible",
+      "the team lacks control over the work"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Name what is hard without theater",
+      "restore decision rights",
+      "show weekly evidence of progress"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Pulse confidence",
+      "voluntary peer support",
+      "regrettable attrition"
+    ],
+    "leadershipNarrative": "Energy is falling because effort, clarity, and progress no longer connect The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "GTM Execution",
+      "Sustainable Teams",
+      "clarity",
+      "culture",
+      "morale"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "manager-development-gaps",
+    "title": "Manager Development Gaps",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Manager lacks coaching and leadership skills.",
+    "symptoms": [
+      "High rep escalation",
+      "Limited growth",
+      "Avoids tough talks"
+    ],
+    "rootCauses": [
+      "No manager training",
+      "Unclear expectations"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams",
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Monthly leadership workshops",
+      "Mentor pairing",
+      "OKRs for managers"
+    ],
+    "enablementActions": [
+      "Leadership playbook"
+    ],
+    "followUpMetrics": [
+      "Manager competency scores"
+    ],
+    "leadershipNarrative": "Make the condition visible: Manager lacks coaching and leadership skills Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Operational Rigor",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "manager-focuses-too-much-on-forecast-not-enough-on-coaching",
+    "title": "Manager Focuses Too Much on Forecast, Not Enough on Coaching",
+    "stage": "Coach",
+    "category": "Manager",
+    "summary": "The manager reports the number but does not improve the decisions that create it.",
+    "symptoms": [
+      "1:1s become deal updates",
+      "reps wait for answers",
+      "the same risks return"
+    ],
+    "rootCauses": [
+      "Forecast pressure crowds out practice",
+      "coaching has no protected cadence"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Separate forecast and coaching sessions",
+      "choose one behavior per rep",
+      "inspect progress next week"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Coaching commitments completed",
+      "repeated risk rate"
+    ],
+    "leadershipNarrative": "The manager reports the number but does not improve the decisions that create it The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Sustainable Teams",
+      "coaching",
+      "forecast",
+      "manager"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "manager-not-coaching-enough",
+    "title": "Manager Not Coaching Enough",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Manager spends too little time coaching reps, hurting performance.",
+    "symptoms": [
+      "<2 sessions/rep/month",
+      "Reps ask peers",
+      "Low engagement"
+    ],
+    "rootCauses": [
+      "Overbooked calendar",
+      "No coaching plan"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams",
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Block coaching slots",
+      "Use templates",
+      "Review effectiveness monthly"
+    ],
+    "enablementActions": [
+      "Shared coaching calendar"
+    ],
+    "followUpMetrics": [
+      "# coaching sessions per rep"
+    ],
+    "leadershipNarrative": "Make the condition visible: Manager spends too little time coaching reps, hurting performance Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Operational Rigor",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "model-drift-changes-account-priorities",
+    "title": "Model Drift Changes Account Priorities",
+    "stage": "Govern",
+    "category": "AI-GTM",
+    "summary": "Scores or recommendations shift over time without a business explanation.",
+    "symptoms": [
+      "Target lists change suddenly",
+      "conversion declines by segment",
+      "no release is visible"
+    ],
+    "rootCauses": [
+      "Input data, buyer behavior, or the model changed without monitoring"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Set a performance baseline",
+      "monitor segment movement",
+      "assign an owner for review and rollback"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Score distribution shift",
+      "conversion by segment",
+      "reviewed changes"
+    ],
+    "leadershipNarrative": "Scores or recommendations shift over time without a business explanation The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "drift",
+      "scoring"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "model-driven-lead-scores-are-ignored",
+    "title": "Model-Driven Lead Scores Are Ignored",
+    "stage": "Diagnose",
+    "category": "AI-GTM",
+    "summary": "A scoring model ranks leads, but sellers still follow habit and intuition.",
+    "symptoms": [
+      "High-score leads age",
+      "reps cannot explain features",
+      "routing is bypassed"
+    ],
+    "rootCauses": [
+      "The score is opaque",
+      "feedback is not captured",
+      "managers do not use it in cadence"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Explain the few signals that matter",
+      "review misses with reps",
+      "create a feedback path to the model owner"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "High-score response time",
+      "override reason coverage",
+      "score conversion"
+    ],
+    "leadershipNarrative": "A scoring model ranks leads, but sellers still follow habit and intuition The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "adoption",
+      "lead scoring"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "no-account-plans-or-territory-planning",
+    "title": "No Account Plans or Territory Planning",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep lacks strategy, leading to reactive coverage.",
+    "symptoms": [
+      "No account plans",
+      "Random outreach",
+      "Low wallet share"
+    ],
+    "rootCauses": [
+      "No planning process",
+      "Ad-hoc tasks"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Train on account planning",
+      "Co-create quarterly plans",
+      "Monthly plan reviews"
+    ],
+    "enablementActions": [
+      "Account plan template"
+    ],
+    "followUpMetrics": [
+      "% accounts planned"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep lacks strategy, leading to reactive coverage Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "no-clear-icp-or-target-account-strategy",
+    "title": "No Clear ICP or Target Account Strategy",
+    "stage": "Plan",
+    "category": "Organization",
+    "summary": "The team is spreading effort across accounts that do not share a reason to buy.",
+    "symptoms": [
+      "Low response quality",
+      "messaging stays generic",
+      "pipeline does not convert"
+    ],
+    "rootCauses": [
+      "ICP is a label, not evidence",
+      "product fit and urgency are mixed together"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Score accounts on problem, change event, fit, and access",
+      "test the pattern",
+      "narrow the list"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Qualified response rate",
+      "conversion by score",
+      "list concentration"
+    ],
+    "leadershipNarrative": "The team is spreading effort across accounts that do not share a reason to buy The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "ICP",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "focus",
+      "targeting"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "no-internal-champions-mapped",
+    "title": "No Internal Champions Mapped",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep fails to identify internal advocates, weakening advocacy.",
+    "symptoms": [
+      "No champion field",
+      "Uncertain champion roles"
+    ],
+    "rootCauses": [
+      "Skipped analysis",
+      "No process"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Teach champion mapping",
+      "Role-play outreach",
+      "Document champions"
+    ],
+    "enablementActions": [
+      "Champion mapping tool"
+    ],
+    "followUpMetrics": [
+      "% opps with champions"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep fails to identify internal advocates, weakening advocacy Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "omnichannel-is-a-strategy-not-a-reality",
+    "title": "Omnichannel is a Strategy, Not a Reality",
+    "stage": "Discover",
+    "category": "Customer",
+    "summary": "The customer talks about connected journeys while teams and measures remain channel-bound.",
+    "symptoms": [
+      "Handoffs break",
+      "offers conflict",
+      "leaders report channel success but customer friction rises"
+    ],
+    "rootCauses": [
+      "No shared journey owner",
+      "incentives stay local",
+      "data arrives after the moment"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Choose one journey",
+      "map the breakpoints and owners",
+      "tie the first change to a customer outcome"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Journey completion",
+      "handoff failure rate",
+      "shared measures"
+    ],
+    "leadershipNarrative": "The customer talks about connected journeys while teams and measures remain channel-bound The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "journey",
+      "omnichannel",
+      "retail"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "opportunities-missing-key-stakeholders",
+    "title": "Opportunities Missing Key Stakeholders",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Deals stall because exec sponsors aren’t mapped.",
+    "symptoms": [
+      "Deals pause",
+      "Only mid-level contacts",
+      "No escalation"
+    ],
+    "rootCauses": [
+      "No stakeholder mapping",
+      "Rep discomfort with execs"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Train on stakeholder map",
+      "Role-play C-suite outreach",
+      "Identify 2 exec sponsors per deal"
+    ],
+    "enablementActions": [
+      "Provide stakeholder-map visual"
+    ],
+    "followUpMetrics": [
+      "# of exec sponsors engaged"
+    ],
+    "leadershipNarrative": "Make the condition visible: Deals stall because exec sponsors aren’t mapped Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "opportunity-hygiene-issues",
+    "title": "Opportunity Hygiene Issues",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Opportunities missing critical data, leading to poor visibility.",
+    "symptoms": [
+      "Incomplete MEDDPICC",
+      "Stale next steps",
+      "Wrong dates"
+    ],
+    "rootCauses": [
+      "Weak CRM discipline",
+      "No cleanup process"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Weekly CRM field reviews",
+      "Coach on data standards",
+      "Hygiene checkpoint in 1:1s"
+    ],
+    "enablementActions": [
+      "Automated CRM reminders"
+    ],
+    "followUpMetrics": [
+      "% opps fully populated"
+    ],
+    "leadershipNarrative": "Make the condition visible: Opportunities missing critical data, leading to poor visibility Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "pipeline-conversion-issues",
+    "title": "Pipeline Conversion Issues",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "High pipeline coverage but low win-rate indicates conversion gaps.",
+    "symptoms": [
+      "Coverage >3×",
+      "Win rate <25%",
+      "No-decision hits"
+    ],
+    "rootCauses": [
+      "Poor qualification gating",
+      "Weak close-plan"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Enforce qualification checklist",
+      "Audit top 20 opps",
+      "Role-play closing"
+    ],
+    "enablementActions": [
+      "Embed gating in CRM"
+    ],
+    "followUpMetrics": [
+      "Win vs. coverage"
+    ],
+    "leadershipNarrative": "Make the condition visible: High pipeline coverage but low win-rate indicates conversion gaps Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "pipeline-heavy-in-early-stages",
+    "title": "Pipeline Heavy in Early Stages",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Opportunities stuck in discovery without progression.",
+    "symptoms": [
+      ">70% of pipeline in discovery/qualification",
+      "Few proposals scheduled",
+      "Deals aging >30 days"
+    ],
+    "rootCauses": [
+      "No clear next-step defined per opp",
+      "Rep unsure how to advance"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Define and document next step for each opp",
+      "Coach qualification questions",
+      "Bi-weekly deal reviews"
+    ],
+    "enablementActions": [
+      "Deploy a simple stage-gating checklist"
+    ],
+    "followUpMetrics": [
+      "% of opps moved stages weekly"
+    ],
+    "leadershipNarrative": "Make the condition visible: Opportunities stuck in discovery without progression Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "pipeline-not-growing-fast-enough",
+    "title": "Pipeline Not Growing Fast Enough",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep’s pipeline coverage is below target for next quarter.",
+    "symptoms": [
+      "Weekly new-opportunity targets missed",
+      "Low prospecting call/email volume",
+      "Pipeline in earlier stages only"
+    ],
+    "rootCauses": [
+      "Inconsistent prospecting cadence",
+      "Lack of clear territory/account plan"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale",
+      "Predictable Revenue",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Set a weekly outreach goal and document in CRM",
+      "Role-play prospecting calls to boost cadence",
+      "Review territory plan for top-20 accounts"
+    ],
+    "enablementActions": [
+      "Provide a shared prospecting tracker"
+    ],
+    "followUpMetrics": [
+      "# of new opportunities created per week"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep’s pipeline coverage is below target for next quarter Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "pipeline-velocity-too-slow",
+    "title": "Pipeline Velocity Too Slow",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Deals linger too long mid-stage, delaying revenue.",
+    "symptoms": [
+      "Avg days in stage > benchmark",
+      "Stalled opps",
+      "Low throughput"
+    ],
+    "rootCauses": [
+      "No exit criteria",
+      "Rep indecision"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Define stage-exit criteria",
+      "Next-step plans weekly",
+      "Highlight aged opps"
+    ],
+    "enablementActions": [
+      "Days-in-stage dashboard"
+    ],
+    "followUpMetrics": [
+      "Median days per stage"
+    ],
+    "leadershipNarrative": "Make the condition visible: Deals linger too long mid-stage, delaying revenue Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "poor-account-segmentation",
+    "title": "Poor Account Segmentation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep targets low-value accounts instead of ideal profiles.",
+    "symptoms": [
+      "Disproportionate small deals",
+      "Low deal size",
+      "No segmentation"
+    ],
+    "rootCauses": [
+      "No ICP clarity",
+      "No segmentation"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Define ICP criteria",
+      "Map and prioritize segments",
+      "Set segmentation KPIs"
+    ],
+    "enablementActions": [
+      "ICP cheat-sheet"
+    ],
+    "followUpMetrics": [
+      "Avg deal size",
+      "ICP adherence"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep targets low-value accounts instead of ideal profiles Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "poor-call-meeting-preparation",
+    "title": "Poor Call/Meeting Preparation",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Reps attend calls unprepared, wasting customer time.",
+    "symptoms": [
+      "No agenda",
+      "Searching for materials",
+      "Frustrated customers"
+    ],
+    "rootCauses": [
+      "No prep process",
+      "Underestimation"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pre-call checklist",
+      "Review prep in 1:1",
+      "Shadow best practices"
+    ],
+    "enablementActions": [
+      "Pre-call template"
+    ],
+    "followUpMetrics": [
+      "% calls prepped"
+    ],
+    "leadershipNarrative": "Make the condition visible: Reps attend calls unprepared, wasting customer time Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Operational Rigor",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "poor-negotiation-strategy",
+    "title": "Poor Negotiation Strategy",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep enters negotiations unprepared, conceding value.",
+    "symptoms": [
+      "Rapid discounting",
+      "No BATNA",
+      "Premature concessions"
+    ],
+    "rootCauses": [
+      "No negotiation playbook",
+      "Lacks confidence"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale",
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Negotiation fundamentals training",
+      "Role-play concessions",
+      "Define BATNA"
+    ],
+    "enablementActions": [
+      "Negotiation checklist"
+    ],
+    "followUpMetrics": [
+      "Avg discount %",
+      "Margin retention"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep enters negotiations unprepared, conceding value Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "poor-time-management-by-rep",
+    "title": "Poor Time Management by Rep",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep fails to prioritize high-value activities.",
+    "symptoms": [
+      "Erratic calendar",
+      "Missed deadlines",
+      "Tasks undone"
+    ],
+    "rootCauses": [
+      "No weekly planning",
+      "No priority framework"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Weekly plan creation",
+      "Use Eisenhower matrix",
+      "Monday plan reviews"
+    ],
+    "enablementActions": [
+      "Planning template"
+    ],
+    "followUpMetrics": [
+      "Plan completion rate"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep fails to prioritize high-value activities Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "post-sale-ai-adoption-data-is-missing-for-expansion",
+    "title": "Post-Sale AI Adoption Data Is Missing for Expansion",
+    "stage": "Grow",
+    "category": "AI-GTM",
+    "summary": "The account team cannot show whether the deployed AI capability is used, trusted, or changing the target workflow.",
+    "symptoms": [
+      "Expansion relies on anecdotes",
+      "champions lack evidence",
+      "usage and outcome data are separate"
+    ],
+    "rootCauses": [
+      "Success measures were not agreed at launch",
+      "telemetry lacks business context"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Define adoption and outcome measures with the customer",
+      "review them together",
+      "tie expansion to proven use"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Active workflow use",
+      "verified outcome measure",
+      "success-review cadence"
+    ],
+    "leadershipNarrative": "The account team cannot show whether the deployed AI capability is used, trusted, or changing the target workflow The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "adoption",
+      "expansion"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "product-led-demos-confuse-the-buyer",
+    "title": "Product-Led Demos Confuse the Buyer",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "The demo shows capability without helping the buyer see a new operating path.",
+    "symptoms": [
+      "Questions scatter",
+      "features pile up",
+      "stakeholders leave with different takeaways"
+    ],
+    "rootCauses": [
+      "The story is not anchored in a priority workflow or decision"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Choose one before-and-after workflow",
+      "show only the evidence that changes the decision",
+      "confirm meaning"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Buyer restates value",
+      "demo-to-next-step conversion"
+    ],
+    "leadershipNarrative": "The demo shows capability without helping the buyer see a new operating path The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "demo",
+      "storytelling",
+      "workflow"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "prompt-library-fragments-across-the-team",
+    "title": "Prompt Library Fragments Across the Team",
+    "stage": "Build",
+    "category": "AI-GTM",
+    "summary": "Useful prompts live in private documents and produce inconsistent customer work.",
+    "symptoms": [
+      "Several versions circulate",
+      "quality depends on one power user",
+      "improvements are not shared"
+    ],
+    "rootCauses": [
+      "No owner, testing method, or retirement rule exists"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Centralize prompts by job",
+      "store examples and guardrails",
+      "review changes in enablement cadence"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Approved prompt use",
+      "duplicate prompts retired",
+      "accepted output rate"
+    ],
+    "leadershipNarrative": "Useful prompts live in private documents and produce inconsistent customer work The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "GTM Execution",
+      "Sustainable Teams",
+      "enablement",
+      "prompts"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "rep-disagreement-with-an-ecosystem-team-member",
+    "title": "Rep Disagreement with an Ecosystem Team Member",
+    "stage": "Coach",
+    "category": "Partner",
+    "summary": "A channel or internal partner conflict is spilling into the customer motion.",
+    "symptoms": [
+      "Mixed messages reach the buyer",
+      "tasks stall",
+      "people defend territory"
+    ],
+    "rootCauses": [
+      "Success measures differ",
+      "roles were never negotiated",
+      "the conflict is treated as personality"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Restate the shared customer outcome",
+      "map roles and decision rights",
+      "agree on one next proof point"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Joint actions completed",
+      "unresolved role conflicts"
+    ],
+    "leadershipNarrative": "A channel or internal partner conflict is spilling into the customer motion The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "alignment",
+      "conflict",
+      "partner"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-missed-deadlines",
+    "title": "Rep Missed Deadlines",
+    "stage": "Execute",
+    "category": "Individual",
+    "summary": "A rep repeatedly misses internal or customer commitments.",
+    "symptoms": [
+      "Follow-ups arrive late",
+      "handoffs surprise partners",
+      "dates move without warning"
+    ],
+    "rootCauses": [
+      "Too many priorities",
+      "weak planning",
+      "the rep does not renegotiate early"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map current commitments",
+      "rank the vital few",
+      "require early renegotiation when a date is at risk"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Commitments met on time",
+      "advance-warning rate"
+    ],
+    "leadershipNarrative": "A rep repeatedly misses internal or customer commitments The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Sustainable Teams",
+      "accountability",
+      "planning",
+      "trust"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-converting-pipeline-to-wins",
+    "title": "Rep Not Converting Pipeline % to Wins",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "High pipeline coverage but low win rate.",
+    "symptoms": [
+      "Coverage >3×",
+      "Win rate <25%",
+      "High no-decision"
+    ],
+    "rootCauses": [
+      "Poor qualification",
+      "No close-plan"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Enforce qual gating",
+      "Audit top opps",
+      "Close coaching"
+    ],
+    "enablementActions": [
+      "Qualification gating"
+    ],
+    "followUpMetrics": [
+      "Win vs. coverage ratio"
+    ],
+    "leadershipNarrative": "Make the condition visible: High pipeline coverage but low win rate Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-creating-maps",
+    "title": "Rep Not Creating MAPs",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep fails to co-create MAPs, leaving customers without clear next steps.",
+    "symptoms": [
+      "No MAP in CRM",
+      "Rep-driven timelines",
+      "Customer confusion"
+    ],
+    "rootCauses": [
+      "No MAP ritual",
+      "Unaware of MAP value"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Introduce MAP template",
+      "Role-play MAP creation",
+      "Require MAP to advance"
+    ],
+    "enablementActions": [
+      "Include MAP as CRM field"
+    ],
+    "followUpMetrics": [
+      "% opps with MAP"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep fails to co-create MAPs, leaving customers without clear next steps Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-engaging-key-buyers",
+    "title": "Rep Not Engaging Key Buyers",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep engages only mid-level contacts, missing decision makers.",
+    "symptoms": [
+      "Single-threaded deals",
+      "Slow buy-in",
+      "Stalled opps"
+    ],
+    "rootCauses": [
+      "No stakeholder mapping",
+      "Exec discomfort"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Conduct stakeholder mapping",
+      "Exec outreach scripts",
+      "Set exec engagement targets"
+    ],
+    "enablementActions": [
+      "Stakeholder map tool"
+    ],
+    "followUpMetrics": [
+      "# exec contacts engaged"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep engages only mid-level contacts, missing decision makers Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-hitting-targets",
+    "title": "Rep Not Hitting Targets",
+    "stage": "Diagnose",
+    "category": "Individual",
+    "summary": "A performance gap is visible, but the cause is still being guessed.",
+    "symptoms": [
+      "Quota gap persists",
+      "activity changes weekly",
+      "coaching jumps between tactics"
+    ],
+    "rootCauses": [
+      "The manager has not separated coverage, conversion, deal size, and cycle time"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Decompose the gap",
+      "choose the leading constraint",
+      "write a two-week behavior plan"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Constraint-specific leading indicator",
+      "plan completion"
+    ],
+    "leadershipNarrative": "A performance gap is visible, but the cause is still being guessed The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "diagnosis",
+      "performance",
+      "targets"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-maturing-pipeline-by-1-2",
+    "title": "Rep Not Maturing Pipeline by 1.2×",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Pipeline isn’t growing fast enough to meet coverage targets.",
+    "symptoms": [
+      "Growth <20% MoM",
+      "No mid-late opps",
+      "Reliance on few deals"
+    ],
+    "rootCauses": [
+      "Insufficient top-funnel",
+      "No stage plan"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue",
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Set monthly stage targets",
+      "Review activities",
+      "Run quick-win campaigns"
+    ],
+    "enablementActions": [
+      "Campaign playbooks"
+    ],
+    "followUpMetrics": [
+      "Coverage ratio vs. target"
+    ],
+    "leadershipNarrative": "Make the condition visible: Pipeline isn’t growing fast enough to meet coverage targets Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-not-securing-high-renewals",
+    "title": "Rep Not Securing High-% Renewals",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Renewal rates lag target, risking churn.",
+    "symptoms": [
+      "Win % <85%",
+      "Heavy discounts",
+      "Delayed conversations"
+    ],
+    "rootCauses": [
+      "No renewal playbook",
+      "Poor CSM alignment"
+    ],
+    "focusAreas": [
+      "GTM Execution",
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Sustainable Teams",
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Develop renewal scripts",
+      "Role-play renewals",
+      "Align with CSM"
+    ],
+    "enablementActions": [
+      "Renewal playbook"
+    ],
+    "followUpMetrics": [
+      "Renewal win %"
+    ],
+    "leadershipNarrative": "Make the condition visible: Renewal rates lag target, risking churn Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "rep-productivity-gaps",
+    "title": "Rep Productivity Gaps",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep’s activity levels fall below benchmarks.",
+    "symptoms": [
+      "<50 calls/week",
+      "Low meeting ratio",
+      "Unlogged tasks"
+    ],
+    "rootCauses": [
+      "Poor time management",
+      "Low discipline"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Review activity reports",
+      "Co-plan weekly schedule",
+      "Accountability partner"
+    ],
+    "enablementActions": [
+      "Productivity dashboard"
+    ],
+    "followUpMetrics": [
+      "Weekly activities logged"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep’s activity levels fall below benchmarks Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "repeated-forecast-misses",
+    "title": "Repeated Forecast Misses",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Weekly forecast often doesn’t match actual outcomes.",
+    "symptoms": [
+      "Forecast vs actual variance >30%",
+      "Managers override",
+      "No method"
+    ],
+    "rootCauses": [
+      "Inconsistent criteria",
+      "Lack of discipline"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Standardize forecast method",
+      "Coach on commit criteria",
+      "Weekly pipeline inspections"
+    ],
+    "enablementActions": [
+      "Embed forecast rubric"
+    ],
+    "followUpMetrics": [
+      "Forecast accuracy %"
+    ],
+    "leadershipNarrative": "Make the condition visible: Weekly forecast often doesn’t match actual outcomes Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "reps-not-getting-executive-customer-contacts",
+    "title": "Reps Not Getting Executive Customer Contacts",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "Deals remain below the level where business priorities and tradeoffs are owned.",
+    "symptoms": [
+      "Meetings stay technical",
+      "value is translated through one contact",
+      "access requests stall"
+    ],
+    "rootCauses": [
+      "The rep has no executive hypothesis",
+      "the current contact sees access as a risk",
+      "value is too generic"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Draft a role-specific executive point of view",
+      "coach a give-get for access",
+      "use an internal sponsor"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Executive meetings secured",
+      "opportunities with a sponsor"
+    ],
+    "leadershipNarrative": "Deals remain below the level where business priorities and tradeoffs are owned The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "executive access",
+      "stakeholders",
+      "value"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "reps-not-personalizing-pitches-by-persona",
+    "title": "Reps Not Personalizing Pitches by Persona",
+    "stage": "Advance",
+    "category": "Opportunity",
+    "summary": "Different stakeholders receive the same story even though they own different risks and outcomes.",
+    "symptoms": [
+      "Decks barely change",
+      "questions stay generic",
+      "internal forwards lose relevance"
+    ],
+    "rootCauses": [
+      "Personas are treated as titles, not decisions and tradeoffs"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Map each role's decision, risk, and proof",
+      "adapt the opening and evidence",
+      "keep one shared narrative"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Role-specific hypotheses confirmed",
+      "multi-thread depth"
+    ],
+    "leadershipNarrative": "Different stakeholders receive the same story even though they own different risks and outcomes The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "message",
+      "persona",
+      "stakeholders"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "retail-buyer-skeptical-of-ai-automation-value",
+    "title": "Retail Buyer Skeptical of AI/Automation Value",
+    "stage": "Advance",
+    "category": "Customer",
+    "summary": "The buyer hears an AI claim but cannot connect it to a decision, risk, or operating metric.",
+    "symptoms": [
+      "Interest stays polite",
+      "security questions arrive early",
+      "pilots lack a business owner"
+    ],
+    "rootCauses": [
+      "The pitch leads with capability",
+      "proof is generic",
+      "governance is treated as a late objection"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Start with one expensive workflow",
+      "define human accountability",
+      "bring evidence and governance into discovery"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Named workflow owner",
+      "agreed baseline",
+      "pilot exit criteria"
+    ],
+    "leadershipNarrative": "The buyer hears an AI claim but cannot connect it to a decision, risk, or operating metric The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "retail",
+      "value"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "retail-customer-has-fragmented-siloed-data",
+    "title": "Retail Customer Has Fragmented, Siloed Data",
+    "stage": "Discover",
+    "category": "Customer",
+    "summary": "The buyer cannot build a shared view of customers, inventory, or performance.",
+    "symptoms": [
+      "Teams reconcile reports manually",
+      "definitions conflict",
+      "decisions arrive late"
+    ],
+    "rootCauses": [
+      "Data ownership is split",
+      "integration priorities follow systems rather than decisions"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Anchor discovery in one costly decision",
+      "map the data and owners behind it",
+      "define the first usable view"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Time to decision",
+      "manual reconciliation hours",
+      "agreed data owners"
+    ],
+    "leadershipNarrative": "The buyer cannot build a shared view of customers, inventory, or performance The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "data",
+      "discovery",
+      "retail"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "sales-plays-not-followed-by-team",
+    "title": "Sales Plays Not Followed by Team",
+    "stage": "Execute",
+    "category": "Enablement",
+    "summary": "A playbook exists, but it is not shaping live account or opportunity decisions.",
+    "symptoms": [
+      "Reps improvise",
+      "managers coach differently",
+      "assets are opened only during training"
+    ],
+    "rootCauses": [
+      "The play is too broad",
+      "it is not embedded in cadence",
+      "managers did not help build it"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Reduce the play to key decisions and artifacts",
+      "practice on live work",
+      "inspect it in manager rhythm"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Play artifact use",
+      "manager inspection rate",
+      "stage conversion"
+    ],
+    "leadershipNarrative": "A playbook exists, but it is not shaping live account or opportunity decisions The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "GTM Execution",
+      "Sustainable Teams",
+      "adoption",
+      "enablement",
+      "playbook"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "single-threaded-deals",
+    "title": "Single-threaded Deals",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Deals rely on one contact, risking stalls if they leave.",
+    "symptoms": [
+      "One primary contact",
+      "No backup",
+      "Stalls if unavailable"
+    ],
+    "rootCauses": [
+      "No multi-thread strategy",
+      "Comfort zone"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Train on multi-threading",
+      "Engage two stakeholders",
+      "Set contact targets"
+    ],
+    "enablementActions": [
+      "Multi-thread checklist"
+    ],
+    "followUpMetrics": [
+      "Contacts per opp"
+    ],
+    "leadershipNarrative": "Make the condition visible: Deals rely on one contact, risking stalls if they leave Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "supply-chain-disruptions-affect-sales-motion",
+    "title": "Supply Chain Disruptions Affect Sales Motion",
+    "stage": "Advance",
+    "category": "Customer",
+    "summary": "Operational uncertainty is changing what the customer can commit to and when.",
+    "symptoms": [
+      "Dates move",
+      "deal scope narrows",
+      "procurement seeks flexibility"
+    ],
+    "rootCauses": [
+      "The business case assumes stable inputs",
+      "risk owners are absent",
+      "scenarios are not modeled"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Bring operations and finance into the deal",
+      "model credible scenarios",
+      "design commercial options around risk"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Risk owners engaged",
+      "scenario plan agreed",
+      "date credibility"
+    ],
+    "leadershipNarrative": "Operational uncertainty is changing what the customer can commit to and when The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "commercial",
+      "risk",
+      "supply chain"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "synthetic-customer-proof-is-used-as-evidence",
+    "title": "Synthetic Customer Proof Is Used as Evidence",
+    "stage": "Advance",
+    "category": "AI-GTM",
+    "summary": "Generated examples are being presented as if they were customer outcomes or references.",
+    "symptoms": [
+      "Case stories lack a source",
+      "numbers cannot be verified",
+      "buyers ask who achieved the result"
+    ],
+    "rootCauses": [
+      "Teams need proof faster than it is approved",
+      "synthetic text is not labeled"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Remove unsupported proof",
+      "label illustrative examples",
+      "build an approved evidence library"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Sourced-proof rate",
+      "unsupported claims removed",
+      "evidence reuse"
+    ],
+    "leadershipNarrative": "Generated examples are being presented as if they were customer outcomes or references The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "AI",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "credibility",
+      "proof"
+    ],
+    "source": "Lead Well AI-GTM expansion",
+    "aiGtm": true
+  },
+  {
+    "id": "team-ignores-competitive-intel",
+    "title": "Team Ignores Competitive Intel",
+    "stage": "Execute",
+    "category": "Team",
+    "summary": "Competitive signals are collected but do not change account strategy or the playbook.",
+    "symptoms": [
+      "Loss notes stay in CRM",
+      "objections recur",
+      "battlecards age"
+    ],
+    "rootCauses": [
+      "Intel has no owner, decision, or feedback loop"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Review one signal in cadence",
+      "decide what changes",
+      "test the response on a live deal"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Signals converted to action",
+      "repeated objection rate"
+    ],
+    "leadershipNarrative": "Competitive signals are collected but do not change account strategy or the playbook The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "GTM Execution",
+      "Sustainable Teams",
+      "competitive intel",
+      "learning",
+      "playbook"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "team-misalignment-on-strategy",
+    "title": "Team Misalignment on Strategy",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Reps pursue conflicting goals, diluting impact.",
+    "symptoms": [
+      "Mixed messaging",
+      "Competing priorities",
+      "Low morale"
+    ],
+    "rootCauses": [
+      "No unified priorities",
+      "No alignment rituals"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment"
+    ],
+    "managementPillars": [
+      "Predictable Revenue",
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Quarterly alignment workshop",
+      "Publish OKRs",
+      "Weekly priority huddles"
+    ],
+    "enablementActions": [
+      "Shared scorecard dashboard"
+    ],
+    "followUpMetrics": [
+      "% team meeting OKRs"
+    ],
+    "leadershipNarrative": "Make the condition visible: Reps pursue conflicting goals, diluting impact Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Predictable Revenue",
+      "Stakeholder Alignment",
+      "Sustainable Teams",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "team-not-improving",
+    "title": "Team Not Improving",
+    "stage": "Coach",
+    "category": "Team",
+    "summary": "The team repeats the same misses even after reviews and training.",
+    "symptoms": [
+      "The same deal risks recur",
+      "retrospectives produce no owner",
+      "coaching notes do not change behavior"
+    ],
+    "rootCauses": [
+      "Feedback is broad",
+      "practice is absent",
+      "managers do not revisit commitments"
+    ],
+    "focusAreas": [
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Sustainable Teams"
+    ],
+    "philosophies": [
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Pick one behavior for the next two weeks",
+      "rehearse it",
+      "inspect one example per rep"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Behavior adoption rate",
+      "repeated miss count"
+    ],
+    "leadershipNarrative": "The team repeats the same misses even after reviews and training The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "GTM Execution",
+      "Sustainable Teams",
+      "behavior",
+      "coaching",
+      "learning"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "territory-planning-is-unclear-or-imbalanced",
+    "title": "Territory Planning is Unclear or Imbalanced",
+    "stage": "Plan",
+    "category": "Organization",
+    "summary": "Coverage does not match market potential, capacity, or account needs.",
+    "symptoms": [
+      "Some books are overloaded",
+      "whitespace is ignored",
+      "ownership disputes persist"
+    ],
+    "rootCauses": [
+      "Segmentation and capacity assumptions are stale",
+      "exceptions are undocumented"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Rebuild around potential and workload",
+      "publish rules",
+      "review exceptions with data"
+    ],
+    "enablementActions": [
+      "Give the team one shared artifact for the new behavior",
+      "Practice the motion in the next manager or deal review"
+    ],
+    "followUpMetrics": [
+      "Potential per rep",
+      "account coverage",
+      "ownership disputes"
+    ],
+    "leadershipNarrative": "Coverage does not match market potential, capacity, or account needs The leadership move is to name the gap, coach the decision behind it, and make the expected behavior inspectable.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coverage",
+      "planning",
+      "territory"
+    ],
+    "source": "Lead Well expansion",
+    "aiGtm": false
+  },
+  {
+    "id": "unclear-next-steps-per-opportunity",
+    "title": "Unclear Next Steps per Opportunity",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Opps stall because next steps aren’t defined.",
+    "symptoms": [
+      "Customer says “I’ll check back”",
+      "No dates in CRM",
+      "Aging opps"
+    ],
+    "rootCauses": [
+      "No next-step ritual",
+      "Follow-up gaps"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Document next steps post-call",
+      "Review in 1:1s",
+      "Meeting wrap-up scripting"
+    ],
+    "enablementActions": [
+      "Next-step CRM field"
+    ],
+    "followUpMetrics": [
+      "% opps with next-step"
+    ],
+    "leadershipNarrative": "Make the condition visible: Opps stall because next steps aren’t defined Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "weak-business-case-development",
+    "title": "Weak Business Case Development",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Rep doesn’t build a formal ROI/business case, hindering exec buy-in.",
+    "symptoms": [
+      "Proposals lack ROI",
+      "Customer questions value"
+    ],
+    "rootCauses": [
+      "No template",
+      "Unfamiliar with financials"
+    ],
+    "focusAreas": [
+      "Stakeholder Alignment",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Innovation at Scale"
+    ],
+    "philosophies": [
+      "Innovation That Serves",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Provide business-case template",
+      "Coach on ROI calculations",
+      "Build case jointly"
+    ],
+    "enablementActions": [
+      "ROI calculator"
+    ],
+    "followUpMetrics": [
+      "% opps with business case"
+    ],
+    "leadershipNarrative": "Make the condition visible: Rep doesn’t build a formal ROI/business case, hindering exec buy-in Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Innovation at Scale",
+      "Stakeholder Alignment",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "weak-mutual-action-plans-maps",
+    "title": "Weak Mutual Action Plans (MAPs)",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "No shared close-plan leaves customers unclear on next steps.",
+    "symptoms": [
+      "No MAP in CRM",
+      "Unilateral commitments",
+      "Customer confusion"
+    ],
+    "rootCauses": [
+      "No MAP template",
+      "No ritual"
+    ],
+    "focusAreas": [
+      "Operational Rigor",
+      "GTM Execution"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Empower Through Values",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Introduce MAP template",
+      "Role-play co-creation",
+      "Review MAP in 1:1s"
+    ],
+    "enablementActions": [
+      "Mandate MAP field in CRM"
+    ],
+    "followUpMetrics": [
+      "% opps with MAP"
+    ],
+    "leadershipNarrative": "Make the condition visible: No shared close-plan leaves customers unclear on next steps Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "GTM Execution",
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  },
+  {
+    "id": "weak-qualification-at-commit-stage",
+    "title": "Weak Qualification at Commit Stage",
+    "stage": "Diagnose",
+    "category": "Field Leadership",
+    "summary": "Deals committed without full qualification, leading to low conversion.",
+    "symptoms": [
+      "Commit deals slip",
+      "Missing MEDDPICC fields",
+      "Soft commits"
+    ],
+    "rootCauses": [
+      "Superficial qualification",
+      "No ritual"
+    ],
+    "focusAreas": [
+      "Operational Rigor"
+    ],
+    "managementPillars": [
+      "Predictable Revenue"
+    ],
+    "philosophies": [
+      "Obsess Over Fundamentals",
+      "Customer-Driven Culture"
+    ],
+    "coachingInterventions": [
+      "Enforce MEDDPICC entry",
+      "Role-play qual calls",
+      "Rep presents summary in review"
+    ],
+    "enablementActions": [
+      "Qualification checklist in CRM"
+    ],
+    "followUpMetrics": [
+      "Commit-to-close %"
+    ],
+    "leadershipNarrative": "Make the condition visible: Deals committed without full qualification, leading to low conversion Then coach the observable behavior, install the smallest useful system, and inspect it in cadence.",
+    "tags": [
+      "Operational Rigor",
+      "Predictable Revenue",
+      "coaching",
+      "field scenario"
+    ],
+    "source": "Simple Excellence",
+    "aiGtm": false
+  }
+]
