@@ -11,7 +11,7 @@ const required = [
   "managementPillars",
   "coachingInterventions",
   "followUpMetrics",
-  "source",
+  "collection",
 ];
 const ids = new Set();
 
@@ -32,9 +32,9 @@ for (const [index, scenario] of scenarios.entries()) {
 }
 
 const aiCount = scenarios.filter((scenario) => scenario.aiGtm).length;
-const originalCount = scenarios.filter((scenario) => scenario.source === "Simple Excellence").length;
-if (aiCount !== 20 || originalCount !== 43) {
-  throw new Error(`Expected 20 AI-GTM and 43 original scenarios; received ${aiCount} and ${originalCount}`);
+const foundationCount = scenarios.filter((scenario) => scenario.collection === "foundation").length;
+if (aiCount !== 20 || foundationCount !== 43) {
+  throw new Error(`Expected 20 AI-GTM and 43 foundation scenarios; received ${aiCount} and ${foundationCount}`);
 }
 
-console.log(`Validated ${scenarios.length} scenarios (${originalCount} original, ${aiCount} AI-GTM).`);
+console.log(`Validated ${scenarios.length} scenarios (${foundationCount} foundation, ${aiCount} AI-GTM).`);

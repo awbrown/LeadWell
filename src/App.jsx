@@ -219,15 +219,15 @@ function App() {
       const matchesType =
         typeFilter === "All scenarios" ||
         (typeFilter === "AI-GTM" && scenario.aiGtm) ||
-        (typeFilter === "Original 43" && scenario.source === "Simple Excellence") ||
-        (typeFilter === "Lead Well expansion" && scenario.source === "Lead Well expansion");
+        (typeFilter === "Foundation 43" && scenario.collection === "foundation") ||
+        (typeFilter === "Lead Well expansion" && scenario.collection === "core");
       return matchesQuery && matchesFocus && matchesType;
     });
   }, [query, focusFilter, typeFilter]);
 
-  const originalCount = scenarios.filter((scenario) => scenario.source === "Simple Excellence").length;
+  const foundationCount = scenarios.filter((scenario) => scenario.collection === "foundation").length;
   const aiCount = scenarios.filter((scenario) => scenario.aiGtm).length;
-  const expansionCount = scenarios.length - originalCount - aiCount;
+  const expansionCount = scenarios.length - foundationCount - aiCount;
 
   return (
     <>
@@ -507,7 +507,7 @@ function App() {
               <span>Preserved foundation, applied expansion, current AI-GTM pressure.</span>
             </div>
             {[
-              [originalCount, "Original scenarios", "mix-original"],
+              [foundationCount, "Foundation scenarios", "mix-original"],
               [expansionCount, "New core scenarios", "mix-core"],
               [aiCount, "AI-GTM scenarios", "mix-ai"],
             ].map(([count, label, className]) => (
@@ -544,7 +544,7 @@ function App() {
               <span className="sr-only">Filter by scenario type</span>
               <select value={typeFilter} onChange={(event) => setTypeFilter(event.target.value)}>
                 <option>All scenarios</option>
-                <option>Original 43</option>
+                <option>Foundation 43</option>
                 <option>Lead Well expansion</option>
                 <option>AI-GTM</option>
               </select>
@@ -662,7 +662,6 @@ function App() {
                   <p>{selected.leadershipNarrative}</p>
                 </div>
               </section>
-              <p className="source-note">Source: {selected.source}</p>
             </div>
           </aside>
         </div>

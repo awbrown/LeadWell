@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build the public Lead Well scenario database.
 
-The original 43 Simple Excellence scenarios remain the foundation. The script
-normalizes their fields, replaces unsupported outcome claims with an observable
-leadership move, and adds hand-authored GTM and AI-GTM scenarios.
+The 43 foundation scenarios remain intact. The script normalizes their fields,
+replaces unsupported outcome claims with an observable leadership move, and adds
+hand-authored GTM and AI-GTM scenarios.
 """
 
 from __future__ import annotations
@@ -104,7 +104,7 @@ def parse_original(path: Path) -> list[dict]:
                     "behavior, install the smallest useful system, and inspect it in cadence."
                 ),
                 "tags": sorted(set(focus + pillars + ["coaching", "field scenario"])),
-                "source": "Simple Excellence",
+                "collection": "foundation",
                 "aiGtm": False,
             }
         )
@@ -151,7 +151,7 @@ def make_scenario(
             "behind it, and make the expected behavior inspectable."
         ),
         "tags": sorted(set(split_items(tags) + focus_areas + pillars)),
-        "source": "Lead Well AI-GTM expansion" if ai else "Lead Well expansion",
+        "collection": "ai-gtm" if ai else "core",
         "aiGtm": ai,
     }
 
@@ -247,8 +247,8 @@ def main() -> None:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(scenarios, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {len(scenarios)} scenarios to {args.output}")
-    print(f"Original: {sum(item['source'] == 'Simple Excellence' for item in scenarios)}")
-    print(f"Core expansion: {sum(item['source'] == 'Lead Well expansion' for item in scenarios)}")
+    print(f"Foundation: {sum(item['collection'] == 'foundation' for item in scenarios)}")
+    print(f"Core expansion: {sum(item['collection'] == 'core' for item in scenarios)}")
     print(f"AI-GTM expansion: {sum(item['aiGtm'] for item in scenarios)}")
 
 

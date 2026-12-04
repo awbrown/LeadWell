@@ -45,7 +45,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -95,7 +95,7 @@
       "cadence",
       "strategy"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -145,7 +145,7 @@
       "agents",
       "handoff"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -195,7 +195,7 @@
       "adoption",
       "copilot"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -242,7 +242,7 @@
       "demo",
       "workflow"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -293,7 +293,7 @@
       "forecast",
       "judgment"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -343,7 +343,7 @@
       "accuracy",
       "meetings"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -392,7 +392,7 @@
       "method",
       "qualification"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -443,7 +443,7 @@
       "Stakeholder Alignment",
       "business case"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -493,7 +493,7 @@
       "Stakeholder Alignment",
       "brand"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -545,7 +545,7 @@
       "spend",
       "tools"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -596,7 +596,7 @@
       "adoption",
       "workflow"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -647,7 +647,7 @@
       "outreach",
       "trust"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -696,7 +696,7 @@
       "differentiation",
       "proposal"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -746,7 +746,7 @@
       "automation",
       "pipeline"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -795,7 +795,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -844,7 +844,7 @@
       "buyer trust",
       "governance"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -890,7 +890,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -941,7 +941,7 @@
       "hiring",
       "onboarding"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -992,7 +992,7 @@
       "hygiene",
       "system"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1043,7 +1043,7 @@
       "governance",
       "security"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -1094,7 +1094,7 @@
       "handoffs",
       "journey"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1143,7 +1143,7 @@
       "proof",
       "value"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1194,7 +1194,7 @@
       "learning",
       "service"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1241,7 +1241,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -1290,7 +1290,7 @@
       "legal",
       "procurement"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1339,7 +1339,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -1387,7 +1387,7 @@
       "data",
       "governance"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1437,7 +1437,7 @@
       "business case",
       "finance"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1484,7 +1484,7 @@
       "executive",
       "marketing"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1533,7 +1533,7 @@
       "executive",
       "revenue"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1580,7 +1580,7 @@
       "executive",
       "technology"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1628,7 +1628,7 @@
       "executive",
       "journey"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1675,7 +1675,7 @@
       "operations",
       "supply chain"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1723,7 +1723,7 @@
       "decision",
       "executive meeting"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1774,7 +1774,7 @@
       "process",
       "velocity"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1825,7 +1825,7 @@
       "credibility",
       "research"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -1875,7 +1875,7 @@
       "decisions",
       "metrics"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -1922,7 +1922,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -1969,7 +1969,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2019,7 +2019,7 @@
       "reporting",
       "truth"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2066,7 +2066,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2115,7 +2115,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2167,7 +2167,7 @@
       "enterprise",
       "stakeholders"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2219,7 +2219,7 @@
       "focus",
       "ownership"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2267,7 +2267,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2318,7 +2318,7 @@
       "enablement",
       "proof"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2365,7 +2365,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2411,7 +2411,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2458,7 +2458,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2505,7 +2505,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2551,7 +2551,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2597,7 +2597,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2648,7 +2648,7 @@
       "feedback",
       "quality"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2699,7 +2699,7 @@
       "culture",
       "morale"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2749,7 +2749,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2799,7 +2799,7 @@
       "forecast",
       "manager"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -2849,7 +2849,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -2898,7 +2898,7 @@
       "drift",
       "scoring"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -2949,7 +2949,7 @@
       "adoption",
       "lead scoring"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -2998,7 +2998,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3048,7 +3048,7 @@
       "focus",
       "targeting"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -3094,7 +3094,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3145,7 +3145,7 @@
       "omnichannel",
       "retail"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -3191,7 +3191,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3237,7 +3237,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3286,7 +3286,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3335,7 +3335,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3389,7 +3389,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3438,7 +3438,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3486,7 +3486,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3535,7 +3535,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3586,7 +3586,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3632,7 +3632,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3683,7 +3683,7 @@
       "adoption",
       "expansion"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -3731,7 +3731,7 @@
       "storytelling",
       "workflow"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -3780,7 +3780,7 @@
       "enablement",
       "prompts"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -3831,7 +3831,7 @@
       "conflict",
       "partner"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -3882,7 +3882,7 @@
       "planning",
       "trust"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -3931,7 +3931,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -3982,7 +3982,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4028,7 +4028,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4076,7 +4076,7 @@
       "performance",
       "targets"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4126,7 +4126,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4178,7 +4178,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4224,7 +4224,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4270,7 +4270,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4320,7 +4320,7 @@
       "stakeholders",
       "value"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4368,7 +4368,7 @@
       "persona",
       "stakeholders"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4419,7 +4419,7 @@
       "retail",
       "value"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4469,7 +4469,7 @@
       "discovery",
       "retail"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4520,7 +4520,7 @@
       "enablement",
       "playbook"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4567,7 +4567,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4619,7 +4619,7 @@
       "risk",
       "supply chain"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4669,7 +4669,7 @@
       "credibility",
       "proof"
     ],
-    "source": "Lead Well AI-GTM expansion",
+    "collection": "ai-gtm",
     "aiGtm": true
   },
   {
@@ -4717,7 +4717,7 @@
       "learning",
       "playbook"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4767,7 +4767,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4817,7 +4817,7 @@
       "coaching",
       "learning"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4867,7 +4867,7 @@
       "planning",
       "territory"
     ],
-    "source": "Lead Well expansion",
+    "collection": "core",
     "aiGtm": false
   },
   {
@@ -4913,7 +4913,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -4961,7 +4961,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -5010,7 +5010,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   },
   {
@@ -5056,7 +5056,7 @@
       "coaching",
       "field scenario"
     ],
-    "source": "Simple Excellence",
+    "collection": "foundation",
     "aiGtm": false
   }
 ]

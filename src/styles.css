@@ -1485,14 +1485,6 @@ select:focus-visible {
 .leadership-note h4 { margin-bottom: 10px; color: #b9c9ff; }
 .leadership-note p { margin: 0; font-family: var(--serif); line-height: 1.5; }
 
-.source-note {
-  margin: 24px 0 0;
-  color: var(--ink-soft);
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
 [data-reveal] {
   opacity: 0;
   transform: translateY(22px);

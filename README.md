@@ -19,11 +19,11 @@ The source of truth is [`src/data/scenarios.json`](src/data/scenarios.json). Eve
 - strategic focus areas, management pillars, and leadership philosophies;
 - coaching and enablement moves;
 - follow-up measures;
-- source provenance and an `aiGtm` flag.
+- a collection identifier and an `aiGtm` flag.
 
 The current mix is:
 
-- 43 normalized Simple Excellence scenarios;
+- 43 Lead Well foundation scenarios;
 - 40 Lead Well GTM expansions;
 - 20 new AI-GTM scenarios.
 
@@ -52,4 +52,3 @@ The implementation follows the approved image concepts in `research/concepts/`:
 - Swiss editorial structure with restrained glass overlays;
 - diagrams, rails, gauges, and tables in place of copy-heavy cards;
 - a generated Victorian scientific instrument as the primary brand object.
-
